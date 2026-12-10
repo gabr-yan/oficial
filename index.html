@@ -1174,6 +1174,28 @@
       .teaser-card p{ margin:0; font-size:14px; color:var(--ink-2); line-height:1.55; }
       .traj-more{ margin-top:24px; }
       .grid-more{ margin-top:22px; }
+
+      /* ===== Rubrica autoral — assinatura artística no lugar do monograma ===== */
+      /* Traço contínuo e abstrato: laço alto, onda dupla e floreio de sublinhado.
+         Não forma letras legíveis — é gesto de caneta, marca de autor. */
+      .logo-mark{ width:58px; height:35px; overflow:visible; }
+      .foot-brand .logo-mark{ width:50px; height:30px; }
+      .hero-mark{ width:min(460px, 68vw); height:auto; }
+      @media (max-width:640px){
+        .logo-mark{ width:48px; height:29px; }
+        .brand .logo-mark{ width:44px; height:27px; }
+        .foot-brand .logo-mark{ width:44px; height:27px; }
+      }
+
+      /* ===== Foto profissional no Sobre — menor, proporção natural, sem deformar ===== */
+      .sobre-photo{ width:100%; max-width:352px; justify-self:center; }
+      .sobre-photo img.portrait-photo{
+        width:100%; height:auto; aspect-ratio:4/5;
+        object-fit:cover; object-position:center 16%;
+      }
+      @media (max-width:880px){
+        .sobre-photo{ max-width:308px; margin-inline:auto; }
+      }
     </style>
   </head>
   <body>
@@ -1181,12 +1203,9 @@
     <header id="topo">
       <div class="wrap nav">
         <a class="brand" href="#inicio" data-i18n-aria="brand_home" aria-label="Voltar ao início">
-          <svg class="logo-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 16V4h12M48 4h12v12M60 48v12H48M16 60H4V48" stroke-width="3.4"/>
-            <path d="M45.4 22.4A13 13 0 1 0 46.6 34.8H36.2" stroke-width="3.1" stroke-linecap="round"/>
-            <path d="M26.8 42.6V24.6h7.1a6.1 6.1 0 0 1 0 12.2h-7.1" stroke-width="3.1" stroke-linecap="round"/>
-            <path class="rubric-swirl" d="M26.8 42.6c.5 4.4 4 6.4 8.6 5.4 3.8-.8 8-1 12.4.4" stroke-width="2.3"/>
-            <path d="M47.5 10.2l.9 3 3 .9-3 .9-.9 3-.9-3-3-.9 3-.9z" fill="currentColor" stroke="none"/>
+          <svg class="logo-mark" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 33C10 17 18 6 27 8c8 2 6 13-2 17-6 3-10-1-7-7 3-7 16-9 25-3 9 6 7 17-1 20 8 2 20-1 28-9" stroke-width="3.4"/>
+            <path d="M8 42c18 5 46 4 64-3-6 4-14 5-20 3" stroke-width="2.5"/>
           </svg>
           <span class="brand-text"><strong>Gabryel Peixoto</strong><small data-i18n="brand_sub">Arquitetura & Design</small></span>
         </a>
@@ -1234,12 +1253,9 @@
           <path d="M64 24 v16 M118 24 v16 M172 24 v16 M64 436 v-16 M118 436 v-16 M472 380 v56 M24 380 h56"/>
           <path d="M452 352 h96 M452 368 h96" opacity=".6"/>
         </svg>
-        <svg class="hero-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 16V4h12M48 4h12v12M60 48v12H48M16 60H4V48" stroke-width="1.6"/>
-          <path d="M45.4 22.4A13 13 0 1 0 46.6 34.8H36.2" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M26.8 42.6V24.6h7.1a6.1 6.1 0 0 1 0 12.2h-7.1" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M26.8 42.6c.5 4.4 4 6.4 8.6 5.4 3.8-.8 8-1 12.4.4" stroke-width="1.1" stroke-linecap="round"/>
-          <path d="M47.5 10.2l.9 3 3 .9-3 .9-.9 3-.9-3-3-.9 3-.9z" fill="currentColor" stroke="none"/>
+        <svg class="hero-mark" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 33C10 17 18 6 27 8c8 2 6 13-2 17-6 3-10-1-7-7 3-7 16-9 25-3 9 6 7 17-1 20 8 2 20-1 28-9" stroke-width="1.6"/>
+          <path d="M8 42c18 5 46 4 64-3-6 4-14 5-20 3" stroke-width="1.2"/>
         </svg>
         <div class="wrap">
           <p class="hero-eyebrow" data-i18n="hero_eyebrow">Arquiteto, Urbanista e Designer · CAU/RO A325401-1</p>
@@ -1837,12 +1853,9 @@
     <footer>
       <div class="wrap foot">
         <div class="foot-brand">
-          <svg class="logo-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 16V4h12M48 4h12v12M60 48v12H48M16 60H4V48" stroke-width="3.4"/>
-            <path d="M45.4 22.4A13 13 0 1 0 46.6 34.8H36.2" stroke-width="3.1" stroke-linecap="round"/>
-            <path d="M26.8 42.6V24.6h7.1a6.1 6.1 0 0 1 0 12.2h-7.1" stroke-width="3.1" stroke-linecap="round"/>
-            <path class="rubric-swirl" d="M26.8 42.6c.5 4.4 4 6.4 8.6 5.4 3.8-.8 8-1 12.4.4" stroke-width="2.3"/>
-            <path d="M47.5 10.2l.9 3 3 .9-3 .9-.9 3-.9-3-3-.9 3-.9z" fill="currentColor" stroke="none"/>
+          <svg class="logo-mark" viewBox="0 0 80 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 33C10 17 18 6 27 8c8 2 6 13-2 17-6 3-10-1-7-7 3-7 16-9 25-3 9 6 7 17-1 20 8 2 20-1 28-9" stroke-width="3.4"/>
+            <path d="M8 42c18 5 46 4 64-3-6 4-14 5-20 3" stroke-width="2.5"/>
           </svg>
           <p><strong>Gabryel Peixoto</strong> · <span data-i18n="ft_line">Arquitetura — Porto Velho - RO · Todo o Brasil</span> — <span id="ano"></span></p>
         </div>
